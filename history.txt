@@ -1,0 +1,38 @@
+    1  apt update && apt upgrade
+    2  apt install bzip2
+    3  reboot
+    4  whoami
+    5  sudo su
+    6  apt install git
+    7  ssh-keygen
+    8  cat $HOME/.ssh/*.pub
+    9  mkdir repogit
+   10  cd repogit/
+   11  git clone git@github.com:Lukitaglao/TP2_Ayso.git
+   12  cd TP2_Ayso/
+   13  cd
+   14  lsblk
+   15  apt install lvm2
+   16  fdisk /dev/sbd
+   17  fdisk /dev/sdb
+   18  fdisk dev/sdc
+   19  fdisk /dev/sdc
+   20  fdisk /dev/sdd
+   21  lsblk
+   22  pvcreate /dev/sdb1 /dev/sdc1 /dev/sdd1
+   23  pvs
+   24  vgcreate datos  /dev/sdb1 /dev/sdc1 /dev/sdd1
+   25  vgs
+   26  lvcreate -L 1G -n www datos
+   27  lvs
+   28  lvcreate -L 4G -n salvas datos
+   29  lvs
+   30  lvs
+   31  lvextend -L +1G /dev/datos/www
+   32  vgs
+   33  lvextend -L +1G /dev/datos/www
+   34  vgs
+   35  lvextend -L +1008mb /dev/datos/www
+   36  vgs
+   37  lvs
+   38  history > history.txt
